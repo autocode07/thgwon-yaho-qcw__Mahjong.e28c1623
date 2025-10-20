@@ -51,7 +51,6 @@ class CallType:
     BIG_MELDED_KAN = 'bmk'
     SMALL_MELDED_KAN = 'smk'
     BONUS = 'bns'
-
     CONCEALED = [CONCEALED_KAN, BONUS]
     OPENED = [CHI, PON, BIG_MELDED_KAN, SMALL_MELDED_KAN]
     ANY = OPENED + CONCEALED

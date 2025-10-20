@@ -46,9 +46,6 @@ def string_to_counts_and_call_counts(string: str) -> tuple[list[int], list[list[
         if call_type in CallType.KAN and sum(call_counts) != 4:
             raise TileInputError(part)
 
-        if call_type not in CallType.KAN and sum(call_counts) != 3:
-            raise TileInputError(part)
-
         calls.append(call_counts)
         all_tiles_counts = map(add, all_tiles_counts, call_counts)
 
